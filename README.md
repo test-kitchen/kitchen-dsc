@@ -30,6 +30,7 @@ A [Test Kitchen](https://kitchen.ci/) provisioner that applies [PowerShell Desir
 
 ## Requirements
 
+- Ruby 4.0 or newer on the machine running Test Kitchen
 - **Windows test instances only.** The instance must be running WMF 4 or newer.
 - A Test Kitchen driver that can provide Windows instances, such as
   [kitchen-vagrant](https://github.com/test-kitchen/kitchen-vagrant),

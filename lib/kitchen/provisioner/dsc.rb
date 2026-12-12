@@ -9,7 +9,6 @@
 # See LICENSE for more details
 
 require "fileutils" unless defined?(FileUtils)
-require "pathname" unless defined?(Pathname)
 require "kitchen/provisioner/base"
 require "kitchen/util"
 require "dsc_lcm_configuration"
